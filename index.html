@@ -29,14 +29,18 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+
+  <div class="crust" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="nav">
       <a class="brand" href="index.html">
         <img src="assets/icon-192.png" width="36" height="36" alt="">
-        <span>Lava Floor AR</span>
+        <span class="brand-mark">Lava Floor <em>AR</em></span>
       </a>
       <ul class="nav-links">
         <li><a href="#play">How you play</a></li>
+        <li><a href="#shots">Screens</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="support.html">Support</a></li>
       </ul>
@@ -48,11 +52,14 @@
       <div class="hero-inner">
         <div class="copy">
           <div class="hero-brand">
-            <img src="assets/icon-192.png" width="72" height="72" alt="Lava Floor AR icon">
-            <h1>Lava Floor AR</h1>
+            <img src="assets/icon-192.png" width="80" height="80" alt="Lava Floor AR icon">
+            <h1>
+              <span class="word-lava">Lava Floor</span>
+              <span class="word-ar">AR</span>
+            </h1>
           </div>
           <p class="lede">Your living room floor turns into lava.</p>
-          <p class="hero-support">Jump from the couch to the ottoman before it eats your socks. LiDAR phones and iPads spot the raised furniture. Friends can pile on over the same Wi-Fi. No internet. No accounts. App Store screenshots are still in progress, so this page stays short for now.</p>
+          <p class="hero-support">Jump furniture to furniture. LiDAR marks the safe spots. Friends hop on over the same Wi‑Fi.</p>
           <div class="hero-cta">
             <!-- TODO: Replace href="#" with the App Store URL when Lava Floor AR is live. -->
             <a class="as-badge" href="#" aria-label="Download on the App Store, coming soon">
@@ -64,45 +71,92 @@
             <p class="soon">Coming soon for iPhone and iPad. Free.</p>
           </div>
         </div>
-        <div class="hero-phones" aria-label="Lava Floor AR screenshots">
-          <figure class="phone">
-            <div class="phone-bezel">
-              <img class="phone-screen" src="assets/screen-4.webp" width="540" height="1174" alt="Close view of cracked basalt lava with teal-rimmed furniture pads.">
-            </div>
-          </figure>
-          <figure class="phone">
-            <div class="phone-bezel">
-              <img class="phone-screen" src="assets/screen-1.webp" width="540" height="1174" alt="Practice Room with glowing cracked lava and teal safe spots on a couch, table, and ottoman.">
-            </div>
-          </figure>
-        </div>
+
+        <figure class="device hero-device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-practice.jpg"
+              width="800"
+              height="1738"
+              alt="Practice Room: cracked lava floor with a couch, coffee table, and ottoman rimmed in teal as safe spots.">
+          </div>
+        </figure>
       </div>
+      <div class="lava-seam" aria-hidden="true"></div>
     </section>
 
-    <section class="shot-strip" aria-label="More screenshots">
-      <div class="track">
-        <figure class="phone">
-          <div class="phone-bezel">
-            <img class="phone-screen" src="assets/screen-2.webp" width="540" height="1174" alt="Multiplayer lobby with Host selected on the local network.">
+    <section class="shots" id="shots" aria-labelledby="shots-heading">
+      <div class="shots-head">
+        <h2 id="shots-heading">Inside the app</h2>
+        <p>Real screens from the living-room build.</p>
+      </div>
+      <div class="shots-track">
+        <figure class="device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-home.jpg"
+              width="800"
+              height="1738"
+              alt="Home screen with Practice Room, Solo AR, Pass &amp; Play, and Multiplayer mode buttons."
+              loading="lazy">
           </div>
-          <figcaption class="phone-label">Lobby</figcaption>
+          <figcaption>Home</figcaption>
         </figure>
-        <figure class="phone">
-          <div class="phone-bezel">
-            <img class="phone-screen" src="assets/screen-3.webp" width="540" height="1174" alt="Results screen after escaping, with a two-player leaderboard.">
+        <figure class="device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-howto.jpg"
+              width="800"
+              height="1738"
+              alt="How to Play sheet explaining that magma rises and you stay on furniture safe islands."
+              loading="lazy">
           </div>
-          <figcaption class="phone-label">After a round</figcaption>
+          <figcaption>How to play</figcaption>
+        </figure>
+        <figure class="device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-lobby.jpg"
+              width="800"
+              height="1738"
+              alt="Multiplayer lobby with Host selected, local network status, and Enter Arena."
+              loading="lazy">
+          </div>
+          <figcaption>Lobby</figcaption>
+        </figure>
+        <figure class="device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-practice.jpg"
+              width="800"
+              height="1738"
+              alt="Practice Room living room with glowing cracked lava and teal-edged furniture pads."
+              loading="lazy">
+          </div>
+          <figcaption>Practice Room</figcaption>
+        </figure>
+        <figure class="device">
+          <div class="device-frame">
+            <img
+              src="assets/shot-results.jpg"
+              width="800"
+              height="1738"
+              alt="Results screen showing Escaped, a finish time of 0:14.1, and a two-player leaderboard."
+              loading="lazy">
+          </div>
+          <figcaption>Results</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="facts" id="play">
       <div class="facts-inner">
-        <h2>How you play</h2>
-        <p>On a LiDAR iPhone or iPad, point at the room. Couches, cushions, and tables turn into safe spots with teal edges. The lava keeps rising during the round, so you keep moving.</p>
-        <p>Friends play on the same Wi-Fi. One person hosts, everyone else joins. Nothing needs the internet, and nobody makes an account.</p>
-        <p>Do not want to scan yet? Open the Practice Room. It is a tiny living room already set up, with the same rising lava and no camera.</p>
-        <p>The app does not collect data. Camera and LiDAR stay on your device. More on the <a href="privacy.html">privacy</a> page. Stuck? <a href="support.html">Support</a>.</p>
+        <p class="kicker"><span class="pad-dot" aria-hidden="true"></span> How you play</p>
+        <h2>Stay off the floor. Beat the rise.</h2>
+        <p>On a LiDAR iPhone or iPad, point at the room. Couches, cushions, chairs, and tables become teal‑edged safe spots. The lava rises during the round, so you keep jumping.</p>
+        <p>Friends play on the same local network. One person hosts, everyone else joins. No internet required. No accounts.</p>
+        <p>Not ready to scan? Open the Practice Room — a built‑in virtual living room with the same rising lava and no camera.</p>
+        <p>Offline after install. The app does not collect data; camera and LiDAR stay on your device. More on the <a href="privacy.html">privacy</a> page. Stuck? <a href="support.html">Support</a>.</p>
       </div>
     </section>
 
